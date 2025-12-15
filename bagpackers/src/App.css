@@ -1,0 +1,51 @@
+.create {
+  color: beige;
+}
+
+.login {
+  color: beige;
+}
+
+.logindiv{
+  margin-top: 20px;
+}
+
+.sign {
+  margin-left: 100px;
+  margin-right: 100px;
+ 
+  
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+  width: 100%;
+}
+
+.content-wrap {
+  flex: 1; /* pushes footer down */
+}
+
+.button button {
+    font-size: 20px;
+    padding: 5px 11px;
+    min-width: 60px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.headers {
+  font-style: italic;
+  font-weight: 700;
+}
+
+.booking {
+  text-align: left;
+}
+
+.booking-btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+}
